@@ -1,48 +1,30 @@
 # edrick-cv
 
-Mi CV en versión web: una sola página, bilingüe (ES/EN), con tema claro/oscuro y un avatar en **pixel art generado en el navegador**.
+Mi CV en forma de página web. Está en español e inglés, tiene tema claro y oscuro, y la foto se muestra en pixel art.
 
-> *My résumé as a website: bilingual, light/dark theme, and a pixel-art avatar generated in the browser with Canvas.*
+![Captura del CV](docs/screenshot.jpg)
 
-🔗 **En vivo:** _próximamente (Vercel)_
+Sitio: _pendiente_
 
-## Lo interesante
+## El avatar en pixel art
 
-### Avatar en pixel art con Canvas
+La foto no está editada a mano. `script.js` la convierte cada vez que se abre la página:
 
-La foto no se edita a mano: `script.js` la convierte en pixel art cada vez que carga la página.
+1. Recorta la cara de `assets/photo.jpg` y la dibuja en un `<canvas>` de 32×32.
+2. Reduce los colores a 10 con k-means, escrito a mano en unas 30 líneas.
+3. El canvas se agranda con `image-rendering: pixelated` para que cada píxel se vea como un cuadro.
 
-1. Recorta la cara de `assets/photo.jpg` y la dibuja en un canvas de **32×32 píxeles**.
-2. Reduce los colores a una paleta de **10 colores con k-means**, implementado desde cero.
-3. El canvas se agranda con `image-rendering: pixelated` para que cada píxel se vea como un bloque.
-4. Al pasar el mouse (o tocar en el celular), la imagen sube de resolución paso a paso hasta la foto real.
+Al pasar el mouse sobre la foto, o al tocarla en el celular, la resolución sube por pasos hasta llegar a la foto real.
 
-### Otros detalles
+## Lo demás
 
-- **Bilingüe sin librerías**: el HTML tiene el texto en español y `script.js` guarda un diccionario en inglés. La preferencia se recuerda con `localStorage`.
-- **Tema claro/oscuro** que respeta `prefers-color-scheme`.
-- **Índice lateral** que marca la sección visible con `IntersectionObserver`.
-- **Accesible**: HTML semántico, foco visible, soporte de teclado en el avatar y `prefers-reduced-motion`.
-- **Responsivo**: dos columnas en escritorio y una en el celular.
+- Traducción sin librerías: el texto en español está en el HTML y el inglés en un objeto dentro de `script.js`. Los elementos traducibles llevan `data-i18n`.
+- El índice de la izquierda marca la sección visible con `IntersectionObserver`.
+- En el celular las dos columnas pasan a una sola.
 
-## Tecnologías
+## Correr en local
 
-HTML · CSS (Grid, variables, `clip-path`) · JavaScript (Canvas API, IntersectionObserver) · Vercel
-
-## Estructura
-
-```
-edrick-cv/
-├── index.html            # Contenido (en español)
-├── styles.css            # Diseño, temas y detalles pixel art
-├── script.js             # Avatar, idioma, tema y navegación
-├── assets/photo.jpg      # Foto original
-└── CV_Edrick_Amaya.docx  # CV descargable
-```
-
-## Ejecutar en local
-
-Es un sitio estático. Para que el canvas pueda leer la foto hay que abrirlo desde un servidor local, no con doble clic:
+El canvas necesita que la página se sirva desde un servidor; abriendo el archivo con doble clic, el navegador no deja leer la foto.
 
 ```bash
 git clone https://github.com/edrickamaya1-dotcom/edrick-cv.git
@@ -50,8 +32,6 @@ cd edrick-cv
 npx serve .
 ```
 
-O usa la extensión **Live Server** de VS Code.
-
 ## Licencia
 
-El código es [MIT](LICENSE). La foto y el contenido del CV son personales: por favor no los reutilices.
+El código es MIT. La foto y el contenido del CV son míos.
