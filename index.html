@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edrick Amaya · Desarrollador de Software</title>
+  <meta name="description" content="Edrick Amaya, desarrollador de software junior en El Salvador. JavaScript, React, Node.js y MySQL." />
+  <meta property="og:title" content="Edrick Amaya · Desarrollador de Software" />
+  <meta property="og:description" content="JavaScript, React, Node.js y MySQL. Disponible para trabajo remoto." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Silkscreen&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <div class="layout">
+    <!-- Columna izquierda (fija en escritorio) -->
+    <header class="side">
+      <div>
+        <figure class="avatar" id="avatar" tabindex="0" aria-label="Foto de Edrick en pixel art. Pasa el mouse para verla normal.">
+          <canvas id="avatarCanvas" width="32" height="32"></canvas>
+          <figcaption class="avatar__hint" data-i18n="avatar.hint">pasa el mouse ▸</figcaption>
+        </figure>
+
+        <p class="status"><i></i><span data-i18n="status">Disponible · remoto</span></p>
+        <h1 class="name">Edrick Amaya</h1>
+        <p class="role" data-i18n="role">Desarrollador de Software Junior</p>
+        <p class="tagline" data-i18n="tagline">Construyo aplicaciones web con JavaScript, React y Node.js. Estudiante en ITCA-FEPADE.</p>
+
+        <nav class="toc" aria-label="Secciones">
+          <a href="#sobre-mi"><span class="toc__num">01</span><span class="toc__line"></span><span data-i18n="nav.about">Sobre mí</span></a>
+          <a href="#proyectos"><span class="toc__num">02</span><span class="toc__line"></span><span data-i18n="nav.projects">Proyectos</span></a>
+          <a href="#habilidades"><span class="toc__num">03</span><span class="toc__line"></span><span data-i18n="nav.skills">Habilidades</span></a>
+          <a href="#formacion"><span class="toc__num">04</span><span class="toc__line"></span><span data-i18n="nav.education">Formación</span></a>
+        </nav>
+      </div>
+
+      <div class="side__bottom">
+        <ul class="links">
+          <li><a href="https://github.com/edrickamaya1-dotcom" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://linkedin.com/in/edrick-xavier-amaya-iraheta-5758aa3a1" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="mailto:edrickamaya1@gmail.com">Email</a></li>
+          <li><a href="CV_Edrick_Amaya.docx" download data-i18n="cv">Descargar CV</a></li>
+        </ul>
+        <div class="prefs">
+          <button id="langToggle" type="button" aria-label="Cambiar idioma / Change language"><span data-lang="es">ES</span> / <span data-lang="en">EN</span></button>
+          <button id="themeToggle" type="button" data-i18n="theme">Tema</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="content">
+      <section id="sobre-mi" aria-labelledby="t-about">
+        <h2 id="t-about" class="label"><span class="label__num">01</span><span data-i18n="nav.about">Sobre mí</span></h2>
+        <p data-i18n="about.1">Estudio Técnico en Ingeniería en Desarrollo de Software en ITCA-FEPADE (graduación esperada en 2027). Me gusta el desarrollo web de punta a punta: maquetar una interfaz que se vea bien en el celular, conectarla a una API y dejar el código ordenado para el siguiente que lo lea.</p>
+        <p data-i18n="about.2">Uno de mis primeros proyectos fue una tienda en línea con HTML, CSS y JavaScript. Desde entonces he trabajado con React, Node.js y Express, y estoy reforzando DevOps y GitHub con los cursos de Microsoft Learn.</p>
+        <p data-i18n="about.3">Busco mi primer puesto como desarrollador junior, de preferencia remoto, en un equipo donde pueda aprender rápido y aportar desde el primer sprint.</p>
+
+        <ul class="facts">
+          <li><span class="facts__k" data-i18n="f.where">Ubicación</span><span>San Juan Opico, El Salvador</span></li>
+          <li><span class="facts__k" data-i18n="f.mode">Modalidad</span><span data-i18n="f.modev">Remoto · tiempo completo</span></li>
+          <li><span class="facts__k" data-i18n="f.focus">Enfoque</span><span>Frontend · Full-stack JS</span></li>
+        </ul>
+      </section>
+
+      <section id="proyectos" aria-labelledby="t-projects">
+        <h2 id="t-projects" class="label"><span class="label__num">02</span><span data-i18n="nav.projects">Proyectos</span></h2>
+        <ol class="projects">
+          <li class="project">
+            <div class="project__head">
+              <span class="project__icon" aria-hidden="true">$</span>
+              <h3><a href="https://github.com/edrickamaya1-dotcom/control-gastos" target="_blank" rel="noopener">Mis Finanzas <span class="arrow">↗</span></a></h3>
+            </div>
+            <p data-i18n="p1">App para llevar control de ingresos y gastos. Calcula el balance del mes, agrupa los gastos por categoría y exporta a CSV. Los cálculos están separados de la interfaz para poder probarlos.</p>
+            <ul class="stack"><li>React</li><li>Vite</li><li>CSS</li><li>node:test</li></ul>
+            <p class="project__links"><a href="#" data-demo="control-gastos" target="_blank" rel="noopener">▸ demo</a></p>
+          </li>
+          <li class="project">
+            <div class="project__head">
+              <span class="project__icon" aria-hidden="true">{}</span>
+              <h3><a href="https://github.com/edrickamaya1-dotcom/inventario-api" target="_blank" rel="noopener">Inventario API <span class="arrow">↗</span></a></h3>
+            </div>
+            <p data-i18n="p2">API REST para el inventario de un negocio pequeño: CRUD de productos, entradas y salidas de stock, alertas de stock bajo y estadísticas. Tiene pruebas de integración y CI en GitHub Actions.</p>
+            <ul class="stack"><li>Node.js</li><li>Express 5</li><li>REST</li><li>GitHub Actions</li></ul>
+          </li>
+          <li class="project">
+            <div class="project__head">
+              <span class="project__icon" aria-hidden="true">▲</span>
+              <h3><a href="https://github.com/edrickamaya1-dotcom/volcan-digital-landing" target="_blank" rel="noopener">Volcán Digital <span class="arrow">↗</span></a></h3>
+            </div>
+            <p data-i18n="p3">Landing page para una agencia web ficticia, sin frameworks. Tema claro/oscuro, filtro de proyectos, precios con interruptor y formulario con validación accesible.</p>
+            <ul class="stack"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <p class="project__links"><a href="#" data-demo="volcan-digital-landing" target="_blank" rel="noopener">▸ demo</a></p>
+          </li>
+          <li class="project">
+            <div class="project__head">
+              <span class="project__icon" aria-hidden="true">#</span>
+              <h3><a href="https://github.com/edrickamaya1-dotcom/Frontend" target="_blank" rel="noopener"><span data-i18n="p4.title">Tienda de electrónicos</span> <span class="arrow">↗</span></a></h3>
+            </div>
+            <p data-i18n="p4">Frontend completo de una tienda en línea: navegación, catálogo y vista de productos, organizado en módulos para que fuera fácil de mantener.</p>
+            <ul class="stack"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git</li></ul>
+          </li>
+        </ol>
+        <p><a class="more" href="https://github.com/edrickamaya1-dotcom?tab=repositories" target="_blank" rel="noopener" data-i18n="more">Ver todos los repositorios →</a></p>
+      </section>
+
+      <section id="habilidades" aria-labelledby="t-skills">
+        <h2 id="t-skills" class="label"><span class="label__num">03</span><span data-i18n="nav.skills">Habilidades</span></h2>
+        <dl class="skills">
+          <dt data-i18n="sk.lang">Lenguajes</dt><dd><span>JavaScript</span><span>Python</span><span>C#</span><span>SQL</span></dd>
+          <dt>Frontend</dt><dd><span>HTML</span><span>CSS</span><span>React</span><span>Vite</span><span>Tailwind CSS</span><span>Bootstrap</span></dd>
+          <dt data-i18n="sk.back">Backend y datos</dt><dd><span>Node.js</span><span>Express</span><span>APIs REST</span><span>MySQL</span><span>Power BI</span></dd>
+          <dt data-i18n="sk.tools">Herramientas</dt><dd><span>Git</span><span>GitHub</span><span>GitHub Actions</span><span>VS Code</span><span>Vercel</span><span>Cisco Packet Tracer</span></dd>
+          <dt data-i18n="sk.platforms">Plataformas</dt><dd><span>Moodle</span><span>WordPress</span><span>Shopify</span><span>cPanel</span></dd>
+        </dl>
+
+        <h3 class="label label--sub" data-i18n="langs">Idiomas</h3>
+        <ul class="langs">
+          <li><span data-i18n="l.es">Español</span><span class="pips" data-level="5" aria-hidden="true"></span><span class="langs__lvl" data-i18n="l.native">Nativo</span></li>
+          <li><span data-i18n="l.en">Inglés</span><span class="pips" data-level="4" aria-hidden="true"></span><span class="langs__lvl">B2 · EF SET</span></li>
+          <li><span data-i18n="l.it">Italiano</span><span class="pips" data-level="3" aria-hidden="true"></span><span class="langs__lvl">B1</span></li>
+        </ul>
+
+        <h3 class="label label--sub" data-i18n="soft">Fortalezas</h3>
+        <p class="soft" data-i18n="softlist">Proactividad · Liderazgo · Adaptabilidad · Trabajo en equipo · Comunicación asertiva · Resolución de problemas</p>
+      </section>
+
+      <section id="formacion" aria-labelledby="t-edu">
+        <h2 id="t-edu" class="label"><span class="label__num">04</span><span data-i18n="nav.education">Formación</span></h2>
+        <ul class="entries">
+          <li>
+            <span class="entries__when" data-i18n="edu.when">Graduación: 2027</span>
+            <div><strong data-i18n="edu.degree">Técnico en Ingeniería en Desarrollo de Software</strong><span>ITCA-FEPADE</span></div>
+          </li>
+        </ul>
+        <h3 class="label label--sub" data-i18n="certs">Certificaciones</h3>
+        <ul class="entries">
+          <li><span class="entries__when">Microsoft Learn</span><div><strong data-i18n="c1">Funcionamiento con DevOps</strong></div></li>
+          <li><span class="entries__when">Microsoft Learn</span><div><strong data-i18n="c2">Introducción a GitHub</strong></div></li>
+          <li><span class="entries__when">Microsoft Learn</span><div><strong data-i18n="c3">Introducción a la IA y agentes generativos</strong></div></li>
+          <li><span class="entries__when">EF SET · 2025</span><div><strong data-i18n="c4">Inglés B2 (Upper Intermediate)</strong></div></li>
+        </ul>
+      </section>
+
+      <section class="cta" aria-labelledby="t-cta">
+        <h2 id="t-cta" class="cta__title" data-i18n="cta.title">¿Trabajamos juntos?</h2>
+        <p data-i18n="cta.text">Si tienes una vacante o un proyecto, escríbeme. Respondo rápido.</p>
+        <a class="btn" href="mailto:edrickamaya1@gmail.com">edrickamaya1@gmail.com</a>
+      </section>
+
+      <footer class="foot">
+        <p data-i18n="foot">Hecho a mano con HTML, CSS y JavaScript, sin frameworks. El pixel art del avatar se genera en el navegador con Canvas.</p>
+        <p><a href="https://github.com/edrickamaya1-dotcom/edrick-cv" target="_blank" rel="noopener" data-i18n="source">Código fuente</a></p>
+      </footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
