@@ -4,7 +4,7 @@ Mi CV en forma de página web. Está en español e inglés, tiene tema claro y o
 
 ![Captura del CV](docs/screenshot.jpg)
 
-Sitio: _pendiente_
+Sitio: https://edrick-cv.vercel.app
 
 ## El avatar en pixel art
 
